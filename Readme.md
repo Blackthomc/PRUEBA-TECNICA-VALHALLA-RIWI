@@ -12,6 +12,7 @@ Proyecto de práctica basado en la Prueba Técnica Frontend · Coder Junior.
 2. CREACIÓN HEADER
 3. CREACIÓN HERO (PRIMERA SECTION)
 4. CREAR "ABOUT" Y "SERVICE"
+5. CREAR "PRICING" Y "TESTIMONIALS"
 
 # QUE SE HA UTILIZADO HASTA EL MOMENTO:
 HTML
@@ -32,3 +33,8 @@ CSS
 
 • Layout reutilizable con CSS Grid y Flexbox: agrupa .two-column y .services-grid bajo un mismo display: grid para estructurar las secciones, y combina display: flex + flex: 0 0 46px en .service-card y .service-icon para que el círculo del ícono nunca se deforme sin importar cuánto texto tenga la tarjeta.
 • Microinteracciones y selectores avanzados: usa :not(.eyebrow) para dar estilo solo al párrafo descriptivo sin afectar la etiqueta superior, y añade microinteracciones sutiles en :hover (como ampliar el gap en .text-link o elevar suavemente las tarjetas con transform: translateY(-3px)).
+ 
+ 
+ **Tailwind CSS (Utility-first):** estilizado directo en el HTML con clases responsivas (`grid-cols-1 sm:grid-cols-2 lg:grid-cols-3`), estados de foco accesibles (`focus-visible:outline`) y paleta consistente (`slate-900` + `lime-200`).
+- **Carrusel de testimonios sin JavaScript:** implementado con inputs `type="radio"` ocultos (`sr-only`) y modificadores `peer/s1` + `peer-checked/s1:block` de Tailwind, permitiendo navegar entre slides con flechas e indicadores (`<label>`).
+- **Semántica y rendimiento:** uso de `<article>`, `<figure>`, `<blockquote>` y `<figcaption>` para citas, más `loading="lazy"` en las imágenes de clientes para optimizar la carga inicial.
