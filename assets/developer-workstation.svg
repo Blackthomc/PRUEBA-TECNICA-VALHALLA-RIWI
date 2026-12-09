@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+<title id="title">Persona trabajando en una estación de desarrollo</title>
+<desc id="desc">Ilustración vectorial de una persona frente a un computador con paneles de código.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26354a"/><stop offset="1" stop-color="#101723"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#243c4b"/><stop offset="1" stop-color="#111d2b"/></linearGradient>
+</defs>
+<rect width="720" height="520" rx="28" fill="url(#bg)"/>
+<circle cx="570" cy="105" r="76" fill="#D6F98A" opacity=".08"/>
+<rect x="350" y="78" width="300" height="208" rx="14" fill="#0b111b" stroke="#526176" stroke-width="8"/>
+<rect x="366" y="94" width="268" height="176" rx="7" fill="url(#screen)"/>
+<path d="M390 125h115M390 148h190M390 171h148M390 194h170M390 217h98" stroke="#D6F98A" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+<path d="M478 286v36m-60 0h120" stroke="#66768d" stroke-width="12" stroke-linecap="round"/>
+<rect x="75" y="325" width="570" height="18" rx="9" fill="#66768d"/>
+<path d="M160 324c-8-74 24-143 83-163 36-13 78 3 91 39 11 31 2 69-17 100l-8 24z" fill="#D6F98A"/>
+<path d="M205 192c-5-45 18-80 56-82 39-2 61 26 56 64-4 33-29 57-63 54-26-2-46-14-49-36" fill="#d4a27c"/>
+<path d="M204 183c-1-46 27-77 66-73 27 3 43 19 47 44-21-9-37-20-49-34-9 27-30 46-64 63" fill="#1b2535"/>
+<path d="M295 250c37 12 58 42 67 74H202c6-40 35-66 93-74" fill="#34475f"/>
+<path d="M330 324l40-96 28 12-25 84" fill="#d4a27c"/>
+<rect x="80" y="365" width="560" height="12" rx="6" fill="#40516a"/>
+<rect x="115" y="395" width="490" height="75" rx="12" fill="#172334" stroke="#3d4d63"/>
+<g fill="#D6F98A"><circle cx="145" cy="420" r="5"/><circle cx="145" cy="444" r="5"/></g>
+<path d="M165 420h135m-135 24h215" stroke="#8493a9" stroke-width="6" stroke-linecap="round"/>
+</svg>
