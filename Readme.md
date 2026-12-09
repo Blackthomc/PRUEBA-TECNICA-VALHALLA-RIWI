@@ -11,6 +11,7 @@ Proyecto de práctica basado en la Prueba Técnica Frontend · Coder Junior.
 1. CREACIÓN DEL PROYECTO
 2. CREACIÓN HEADER
 3. CREACIÓN HERO (PRIMERA SECTION)
+4. CREAR "ABOUT" Y "SERVICE"
 
 # QUE SE HA UTILIZADO HASTA EL MOMENTO:
 HTML
@@ -20,3 +21,14 @@ HTML
 CSS
 • Sistema de diseño con variables (:root) y fluidez: centraliza colores, radios y anchos en Custom Properties, y combina funciones modernas como clamp() en el h1 y min() en .container para adaptarse a distintos tamaños de pantalla sin depender de múltiples media queries.
 • Interactividad y estados accesibles sin JS: usa .menu-toggle:checked ~ .site-nav para desplegar el menú, :focus-visible para resaltar el foco por teclado y :invalid:not(:placeholder-shown) para validar visualmente el correo solo después de que el usuario empieza a escribir. (Ojo: en el bloque :root falta la llave de cierre } antes de * { box-sizing: border-box; } y sobra una  al final del archivo).
+
+
+HTML
+
+• Semántica específica por tipo de contenido: usa <figure> y <figcaption> para asociar la ilustración con su pie de foto en Nosotros, y <article> para cada tarjeta de servicio, indicando que cada tarjeta es una unidad de contenido independiente y reutilizable.
+• Accesibilidad en imágenes e íconos: incluye un alt descriptivo en el <img> para explicar la escena a lectores de pantalla, mientras marca los símbolos decorativos (→, ↗, ⌁, ◎) con aria-hidden="true" para evitar ruido en la lectura por voz.
+
+CSS
+
+• Layout reutilizable con CSS Grid y Flexbox: agrupa .two-column y .services-grid bajo un mismo display: grid para estructurar las secciones, y combina display: flex + flex: 0 0 46px en .service-card y .service-icon para que el círculo del ícono nunca se deforme sin importar cuánto texto tenga la tarjeta.
+• Microinteracciones y selectores avanzados: usa :not(.eyebrow) para dar estilo solo al párrafo descriptivo sin afectar la etiqueta superior, y añade microinteracciones sutiles en :hover (como ampliar el gap en .text-link o elevar suavemente las tarjetas con transform: translateY(-3px)).
