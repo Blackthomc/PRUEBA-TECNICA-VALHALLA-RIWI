@@ -78,6 +78,13 @@ h1 span, h2 span { color: var(--color-accent); }
 .text-link { display: inline-flex; align-items: center; gap: .75rem; margin-top: .7rem; color: var(--color-accent); font-weight: 700; text-decoration: none; }
 .text-link:hover { gap: 1rem; }
 .about-visual { margin: 1rem; padding: .8rem; border: 1px solid #303a4c; border-radius: var(--radius-card); background: linear-gradient(145deg, #202b3d, #101723); }
+
+.two-column, .services-grid, .faq-grid { display: grid; gap: 2.5rem; align-items: center; }
+.section-copy h2, .section-heading h2, .faq-grid h2 { margin-bottom: 1.1rem; font-size: clamp(2rem, 5vw, 3.15rem); line-height: 1.12; letter-spacing: -.055em; }
+.section-copy > p:not(.eyebrow) { color: var(--color-muted); max-width: 570px; }
+.text-link { display: inline-flex; align-items: center; gap: .75rem; margin-top: .7rem; color: var(--color-accent); font-weight: 700; text-decoration: none; }
+.text-link:hover { gap: 1rem; }
+.about-visual { margin: 0; padding: .8rem; border: 1px solid #303a4c; border-radius: var(--radius-card); background: linear-gradient(145deg, #202b3d, #101723); }
 .about-visual img { width: 100%; border-radius: 18px; }
 .about-visual figcaption { padding: .8rem .5rem .25rem; color: var(--color-muted); text-align: center; font-size: .75rem; }
 .services { background: linear-gradient(180deg, transparent, rgb(28 35 51 / .25), transparent); }
