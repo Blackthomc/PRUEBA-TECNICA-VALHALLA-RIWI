@@ -25,6 +25,7 @@
         <a href="#about">Nosotros</a>
         <a href="#services">Servicios</a>
         <a href="#faq">Preguntas</a>
+        <a href="#pricing">Precios</a>
         <a href="#testimonials">Testimonios</a>
       </nav>
     </div>
@@ -54,6 +55,7 @@
           <a class="text-link" href="#services">Conoce más <span aria-hidden="true">→</span></a>
         </div>
         <figure class="about-visual">
+          <img src="assets/developer-workstation.svg" alt="Ilustración de una persona programando frente a varios monitores">
           <img src="assets/img/developer-workstation.svg" alt="Ilustración de una persona programando frente a varios monitores">
           <figcaption>Revisión humana + análisis automatizado</figcaption>
         </figure>
@@ -124,6 +126,41 @@
       </div>
     </section>
 
+<section class="faq-section section-space" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div>
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 id="faq-title">Resolvemos tus <span>dudas</span></h2>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>¿Cómo me registro en el servicio?</summary>
+              <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Qué debo preparar antes de empezar?</summary>
+              <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+            </details>
+            <details class="faq-item">
+              <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+              <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+            </details>
+          </div>
+        </div>
+        <aside class="newsletter" aria-labelledby="newsletter-title">
+          <span class="newsletter-mark" aria-hidden="true">✳</span>
+          <h3 id="newsletter-title">¿Cómo podemos ayudarte?</h3>
+          <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+          <form class="subscribe-form newsletter-form" action="mailto:hola@valhalla.example" method="get">
+            <label class="visually-hidden" for="newsletter-email">Correo electrónico</label>
+            <input id="newsletter-email" name="email" type="email" placeholder="tu@empresa.com" autocomplete="email" required>
+            <button class="button button-primary" type="submit">Suscribirme</button>
+          </form>
+          <p class="form-note">Sin spam. Puedes darte de baja cuando quieras.</p>
+        </aside>
+      </div>
+    </section>
+
+
         <section id="testimonials" class="mx-auto max-w-6xl px-6 py-16">
       <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
@@ -141,6 +178,7 @@
         <div class="hidden rounded-3xl border border-slate-700 bg-slate-900 p-7 sm:p-8 peer-checked/s1:block">
           <div class="flex flex-col justify-between gap-6 sm:flex-row sm:items-center">
             <figure class="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
+              <img src="assets/img/cliente-1.jpg" loading="lazy" alt="María Fernanda López" class="h-16 w-16 shrink-0 rounded-full object-cover object-top ring-2 ring-lime-200" /> 
               <img src="assets/cliente-1.jpg" loading="lazy" alt="María Fernanda López" class="h-16 w-16 shrink-0 rounded-full object-cover object-top ring-2 ring-lime-200" /> 
               <div>
                 <blockquote class="max-w-2xl text-base leading-relaxed text-slate-200">
@@ -171,6 +209,7 @@
         <div class="hidden rounded-3xl border border-slate-700 bg-slate-900 p-7 sm:p-8 peer-checked/s2:block">
           <div class="flex flex-col justify-between gap-6 sm:flex-row sm:items-center">
             <figure class="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
+              <img src="assets/img/cliente-2.jpeg" loading="lazy" alt="Andrés Morales" class="h-16 w-16 shrink-0 rounded-full object-cover object-top ring-2 ring-lime-200" /> 
               <img src="assets/cliente-2.jpg" loading="lazy" alt="Andrés Morales" class="h-16 w-16 shrink-0 rounded-full object-cover object-top ring-2 ring-lime-200" /> -->
               <div>
                 <blockquote class="max-w-2xl text-base leading-relaxed text-slate-200">
@@ -200,6 +239,7 @@
         <div class="hidden rounded-3xl border border-slate-700 bg-slate-900 p-7 sm:p-8 peer-checked/s3:block">
           <div class="flex flex-col justify-between gap-6 sm:flex-row sm:items-center">
             <figure class="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
+              <img src="assets/img/cliente-3.jpg" loading="lazy" alt="Valeria Gómez" class="h-16 w-16 shrink-0 rounded-full object-cover object-top ring-2 ring-lime-200" /> 
               <img src="assets/cliente-3.jpg" loading="lazy" alt="Valeria Gómez" class="h-16 w-16 shrink-0 rounded-full object-cover object-top ring-2 ring-lime-200" /> -->
               <div>
                 <blockquote class="max-w-2xl text-base leading-relaxed text-slate-200">
@@ -246,5 +286,20 @@
       </div>
     </section>
 </main>
+
+ <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home">Valhalla<span>.</span></a>
+      <p>© 2026 Valhalla. Todos los derechos reservados.</p>
+      <nav aria-label="Navegación del pie de página">
+        <a href="#about">Nosotros</a>
+        <a href="#services">Servicios</a>
+        <a href="#testimonials">Testimonios</a>
+        <a href="#pricing">Precios</a>
+        <a href="#home">Volver arriba ↑</a>
+      </nav>
+    </div>
+  </footer>
+  
 </body>
 </html>

@@ -38,3 +38,7 @@ CSS
  **Tailwind CSS (Utility-first):** estilizado directo en el HTML con clases responsivas (`grid-cols-1 sm:grid-cols-2 lg:grid-cols-3`), estados de foco accesibles (`focus-visible:outline`) y paleta consistente (`slate-900` + `lime-200`).
 - **Carrusel de testimonios sin JavaScript:** implementado con inputs `type="radio"` ocultos (`sr-only`) y modificadores `peer/s1` + `peer-checked/s1:block` de Tailwind, permitiendo navegar entre slides con flechas e indicadores (`<label>`).
 - **Semántica y rendimiento:** uso de `<article>`, `<figure>`, `<blockquote>` y `<figcaption>` para citas, más `loading="lazy"` en las imágenes de clientes para optimizar la carga inicial.
+
+ **Footer semántico y accesible:** uso de `<footer>` y `<nav aria-label="Navegación del pie de página">` con enlaces internos a cada sección y botón de retorno rápido al inicio (`#home`).
+- **Flexbox adaptativo en pie de página:** diseño *mobile-first* apilado en columna (`flex-direction: column`) con `flex-wrap: wrap` para evitar desbordamientos en pantallas pequeñas.
+- **Media queries responsivas:** adaptación progresiva del layout (navegación horizontal en escritorio, formularios en línea, grillas de dos/tres columnas y distribución horizontal del footer) manteniendo consistencia visual en cualquier dispositivo.
